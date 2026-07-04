@@ -1,0 +1,13 @@
+{
+  "itemGroup.dawn": "Example Mod Tab",
+  "block.dawn.example_block": "Example Block",
+  "item.dawn.example_item": "Example Item",
+
+  "dawn.configuration.title": "Dawn Configs",
+  "dawn.configuration.section.dawn.common.toml": "Dawn Configs",
+  "dawn.configuration.section.dawn.common.toml.title": "Dawn Configs",
+  "dawn.configuration.items": "Item List",
+  "dawn.configuration.logDirtBlock": "Log Dirt Block",
+  "dawn.configuration.magicNumberIntroduction": "Magic Number Text",
+  "dawn.configuration.magicNumber": "Magic Number"
+}
